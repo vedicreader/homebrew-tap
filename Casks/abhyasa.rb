@@ -1,6 +1,6 @@
 cask "abhyasa" do
-  version "0.0.35"
-  sha256 "aa060e0bff97db91550b755acbfd49002f6f5cf3dc913de2872a5fe5f58bb849"
+  version "0.0.36"
+  sha256 "04599b9717c98cb64f9057fe142072dcba32a6b90ad7ed576985306e3daa7ec3"
 
   url "https://github.com/vedicreader/abhyasa/releases/download/mac-v#{version}/Abhyasa-#{version}.zip"
   name "Abhyasa"
