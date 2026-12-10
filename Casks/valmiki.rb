@@ -1,6 +1,6 @@
 cask "valmiki" do
-  version "0.1.0"
-  sha256 "8c66021e442ba045b268949ae1c04513aa3f70408a2b05d5118f90942458b078"
+  version "0.1.1"
+  sha256 "3e86f85e1291cba955ca2092db4006221939d077f3f354734b99b375b677e14b"
 
   url "https://github.com/vedicreader/valmiki/releases/download/mac-v#{version}/Valmiki-#{version}.zip"
   name "Valmiki"
