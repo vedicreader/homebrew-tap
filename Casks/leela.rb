@@ -1,6 +1,6 @@
 cask "leela" do
-  version "1.2.9"
-  sha256 "988a3728d561be09bfa29908d56e63c29cc66736157f86d62f0e0fbe5af91366"
+  version "1.2.10"
+  sha256 "7fbdd9e26abc077cfd5ebef5c4543fd9295dfb235d54887882006452307d2140"
 
   url "https://github.com/vedicreader/leela/releases/download/#{version}/Leela-macOS.zip"
   name "Leela"
